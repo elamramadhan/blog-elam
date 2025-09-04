@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Erlambang Ramadhan</title>
+  <!-- FONT AWESOME UNTUK IKON -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* ========== STYLE DASAR ========== */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: #eef6fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      color: #005f99;
+    }
+
+    a {
+      color: #005f99;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ========== HEADER ========== */
+    header {
+      background: linear-gradient(135deg, #0077b6, #0096c7);
+      color: white;
+      padding: 30px 15px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1rem;
+    }
+
+    /* ========== NAVBAR ========== */
+    nav {
+      background: #023e8a;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #0096c7;
+    }
+
+    /* ========== CONTAINER & CARD ========== */
+    .container {
+      max-width: 950px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .post, .card {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .post h2, .card h2 {
+      margin-top: 0;
+    }
+
+    .post small {
+      color: #777;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+
+    /* ========== BUTTON WHATSAPP ========== */
+    .btn-whatsapp {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn-whatsapp:hover {
+      background: #1ebc57;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      nav a {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Blog Pribadi</h1>
+    <p>oleh Erlambang Ramadhan</p>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#home"><i class="fas fa-house"></i> Home</a>
+    <a href="#tentang"><i class="fas fa-user"></i> Tentang Saya</a>
+    <a href="#projek"><i class="fas fa-briefcase"></i> Projek Saya</a>
+    <a href="#kontak"><i class="fas fa-envelope"></i> Kontak</a>
+  </nav>
+
+  <!-- POSTINGAN -->
+  <div class="container" id="home">
+    <div class="post">
+      <h2>Postingan Pertama: Selamat Datang!</h2>
+      <small>Ditulis pada 3 September 2025</small>
+      <p>Halo semuanya 👋 Selamat datang di blog saya.  
+      Blog ini saya buat sebagai tempat berbagi pengalaman, menulis catatan pribadi, 
+      dan membagikan karya sederhana yang saya buat. Semoga bermanfaat!</p>
+    </div>
+
+    <div class="post">
+      <h2>Cara Membuat Website Daftar Harga Aquarium</h2>
+      <small>Ditulis pada 2 September 2025</small>
+      <p>Saya pernah membuat website sederhana untuk menampilkan daftar ukuran dan harga aquarium. 
+      Dengan HTML, CSS, dan sedikit JavaScript, kita bisa membuat daftar produk online 
+      yang terlihat menarik dan mudah digunakan.</p>
+    </div>
+
+    <div class="post">
+      <h2>Pengalaman Belajar Coding di HP</h2>
+      <small>Ditulis pada 1 September 2025</small>
+      <p>Saya memulai belajar coding menggunakan aplikasi Acode di HP Android. 
+      Walaupun sederhana, ternyata bisa digunakan untuk membuat website pribadi, aplikasi catatan, 
+      bahkan kalkulator modern. Belajar coding itu seru!</p>
+    </div>
+
+    <!-- ARTIKEL KEHIDUPAN SEHARI-HARI -->
+    <div class="post">
+      <h2>Kehidupan Sehari-hari Saya</h2>
+      <small>Ditulis pada 3 September 2025</small>
+      <p>Halo, perkenalkan saya <b>Erlambang Ramadhan</b>. Saat ini umur saya adalah 17 tahun, 
+      dan tepat di bulan Oktober mendatang saya akan berusia 18 tahun. 
+      Saya baru saja lulus dari <b>SMK Karya Guna 2</b> pada bulan Mei 2025 lalu.</p>
+
+      <p>Seperti kebanyakan fresh graduate lainnya, saya juga mencoba mencari pekerjaan lewat aplikasi pencari kerja. 
+      Namun, saya merasakan sendiri bahwa mencari pekerjaan untuk lulusan baru ternyata tidak mudah, 
+      apalagi jika belum punya pengalaman atau “orang dalam” (ordal). 
+      Usia saya yang masih 17 tahun juga menjadi salah satu hambatan, 
+      karena banyak perusahaan mensyaratkan minimal 18 tahun.</p>
+
+      <p>Walaupun begitu, saya tidak mau bermalas-malasan dan hanya berdiam diri di rumah. 
+      Saya tetap berusaha mencari pekerjaan lepas yang bisa dilakukan di usia saya sekarang. 
+      Sampai suatu ketika, saya melihat teman-teman saya mulai belajar membuat website dengan coding. 
+      Dari situlah saya tertarik dan mulai belajar juga, agar saya bisa membuat portofolio 
+      dan menyiapkan diri menjadi seorang freelancer.</p>
+
+      <p>Ternyata coding itu seru sekali, apalagi jika sudah mengerti script atau syntax-nya. 
+      Memang awalnya sulit, tetapi dengan adanya teknologi di era sekarang, 
+      termasuk bantuan AI, belajar coding bisa jadi lebih mudah. 
+      Namun, tetap saja semua itu butuh <i>proses</i> dan ketekunan.</p>
+
+      <h3>Review Perangkat yang Saya Gunakan</h3>
+      <p>Saya membuat website menggunakan <b>HP Redmi 12</b> yang memiliki RAM 8GB dan ROM 128GB. 
+      Aplikasi yang saya gunakan untuk belajar dan membuat website antara lain:</p>
+      <ul>
+        <li><b>Acode</b> → sebagai code editor</li>
+        <li><b>Termux</b> → untuk terminal dan menjalankan perintah Linux</li>
+        <li><b>GitHub</b> → untuk menyimpan dan mem-publish website saya</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- TENTANG SAYA -->
+  <div class="container" id="tentang">
+    <div class="card">
+      <h2>Tentang Saya</h2>
+      <p><b>Nama Lengkap:</b> Erlambang Ramadhan</p>
+      <p><b>Latar Belakang Pendidikan:</b> SMK Karya Guna 2</p>
+      <p><b>Minat/Hobi:</b> Futsal, Badminton, Lari</p>
+      <p><b>Alasan Membuat Blog:</b> Dari blog, kamu bisa menemukan banyak koneksi baru. 
+      Orang-orang dengan minat yang sama bisa saling bertemu, 
+      bahkan membuka kesempatan kerja, bisnis, atau kolaborasi.</p>
+    </div>
+  </div>
+
+  <!-- PROJEK SAYA -->
+  <div class="container" id="projek">
+    <div class="card">
+      <h2>Projek Saya</h2>
+      <p><b>Portofolio:</b> 
+        <a href="https://elamramadhan.github.io/elam-portofolio/" target="_blank">
+          https://elamramadhan.github.io/elam-portofolio/
+        </a>
+      </p>
+      <ul>
+        <li>Website daftar harga: 
+          <a href="https://elamramadhan.github.io/website-listharga/" target="_blank">
+            https://elamramadhan.github.io/website-listharga/
+          </a>
+        </li>
+        <li>Kalkulator modern: 
+          <a href="https://elamramadhan.github.io/elam-kalkulator/" target="_blank">
+            https://elamramadhan.github.io/elam-kalkulator/
+          </a>
+        </li>
+        <li>Catatan modern: 
+          <a href="https://elamramadhan.github.io/elam-catatan/" target="_blank">
+            https://elamramadhan.github.io/elam-catatan/
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- KONTAK -->
+  <div class="container" id="kontak">
+    <div class="card">
+      <h2>Kontak</h2>
+      <p>Email: <a href="mailto:ramadhanerlambang3@gmail.com">ramadhanerlambang3@gmail.com</a></p>
+      <p>WhatsApp: <a class="btn-whatsapp" href="https://wa.me/+6285695073713" target="_blank">Chat via WhatsApp</a></p>
+      <p>Instagram: <a href="https://instagram.com/Lammyalid_" target="_blank">@Lammyalid_</a></p>
+      <p>Facebook: <a href="https://facebook.com/erlambang.ramadhan" target="_blank">Erlambang Ramadhan</a></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© Ramadhan Projek - 2025</p>
+  </footer>
+
+</body>
+</html>
